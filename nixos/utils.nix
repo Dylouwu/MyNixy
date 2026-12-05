@@ -55,10 +55,6 @@ in {
     };
     gvfs.enable = true;
     libinput.enable = true;
-    scx = {
-      enable = true;
-      scheduler = "scx_lavd";
-    };
     power-profiles-daemon.enable = true;
     udisks2.enable = true;
     upower.enable = true;
@@ -78,7 +74,6 @@ in {
   };
 
   environment.systemPackages = with pkgs; [
-    hyprland-qtutils
     fd
     bc
     gcc
