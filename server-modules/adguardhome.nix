@@ -3,7 +3,7 @@ let domain = "adguard.${config.var.domain}";
 in {
   services.adguardhome = {
     enable = true;
-    port = 3000;
+    settings.http.address = "127.0.0.1:3000";
   };
 
   services.nginx.virtualHosts."${domain}" = {
@@ -11,7 +11,7 @@ in {
     forceSSL = true;
     locations."/" = {
       proxyPass =
-        "http://127.0.0.1:${toString config.services.adguardhome.port}";
+        "http://${toString config.services.adguardhome.settings.http.address}";
     };
   };
 }

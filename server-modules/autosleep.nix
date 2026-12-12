@@ -2,7 +2,7 @@
 let
   wakeHour = 8;
   wakeMinute = 0;
-  sleepHour = 0;
+  sleepHour = 2;
   sleepMinute = 0;
   timezone = "Europe/Paris";
 in {
@@ -54,7 +54,7 @@ in {
         fi
 
         echo "Sleeping now, will wake in $delta seconds (at $(date -d "@$target_wake" "+%Y-%m-%d %H:%M:%S %Z"))..."
-        ${pkgs.utillinux}/bin/rtcwake -m mem -s "$delta"
+        ${pkgs.util-linux}/bin/rtcwake -m mem -s "$delta"
       '';
     };
   };
