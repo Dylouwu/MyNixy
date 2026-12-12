@@ -12,7 +12,7 @@ in {
     nextcloud = {
       enable = true;
       hostName = domain;
-      package = pkgs.nextcloud33;
+      package = pkgs.nextcloud35;
       database.createLocally = true;
       configureRedis = true;
       maxUploadSize = "64G";
@@ -26,8 +26,6 @@ in {
 
       config = {
         dbtype = "pgsql";
-        adminuser = config.var.username;
-        adminpassFile = config.sops.secrets.nextcloud-pwd.path;
       };
       # Suggested by Nextcloud's health check.
       phpOptions."opcache.interned_strings_buffer" = "16";

@@ -16,10 +16,6 @@ in {
       cloudflare-dns-token = {
         path = "/etc/cloudflare/dnskey.txt";
       };
-      nextcloud-pwd = {
-        owner = "nextcloud";
-        path = "/etc/nextcloud/pwd.txt";
-      };
       adguard-pwd = { owner = "glance"; };
       tailscale-api-key = { owner = "glance"; };
       minecraft-api-key = {
