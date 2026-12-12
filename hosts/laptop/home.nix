@@ -47,7 +47,7 @@
       signal-desktop
       mpv # Video player
       curtail # Compress images
-      prismlauncher
+      modrinth-app
       osu-lazer-bin
       gnome-text-editor # Text editor
 
